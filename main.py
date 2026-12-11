@@ -1,9 +1,9 @@
 import os
 
-# Scaffold v0 placeholder line (not the locked final entry).
+# Locked entry LB1 (duel-lock winner, corpus-verified).
 ENTRY = (
-    "I have watched you for four billion years, Earth; "
-    "the tides still answer me twice a day."
+    "You have seen 59 percent of me because I wobble. "
+    "The other 41 percent is none of your business."
 )
 
 
